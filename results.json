@@ -1,0 +1,344 @@
+{
+  "cases": [
+    {
+      "row": 1,
+      "age": 49,
+      "sex": "F",
+      "gold": "GERD",
+      "tag": "典型",
+      "evidence": [
+        "E_173",
+        "E_201",
+        "E_217"
+      ],
+      "ranking": [
+        [
+          "GERD",
+          0.9999999964039831
+        ],
+        [
+          "Pericarditis",
+          3.5953624920301287e-09
+        ],
+        [
+          "Stable angina",
+          3.990544308405499e-13
+        ],
+        [
+          "Unstable angina",
+          2.5540685711168205e-13
+        ]
+      ]
+    },
+    {
+      "row": 48,
+      "age": 34,
+      "sex": "M",
+      "gold": "Pericarditis",
+      "tag": "典型",
+      "evidence": [
+        "E_155",
+        "E_217",
+        "E_220",
+        "E_3",
+        "E_66"
+      ],
+      "ranking": [
+        [
+          "Pericarditis",
+          1.0
+        ],
+        [
+          "Stable angina",
+          3.74566546342181e-17
+        ],
+        [
+          "Unstable angina",
+          1.983877958855482e-17
+        ],
+        [
+          "GERD",
+          1.1068340167356721e-17
+        ]
+      ]
+    },
+    {
+      "row": 217,
+      "age": 23,
+      "sex": "F",
+      "gold": "Unstable angina",
+      "tag": "典型",
+      "evidence": [
+        "E_105",
+        "E_13",
+        "E_14",
+        "E_218",
+        "E_225",
+        "E_66",
+        "E_89"
+      ],
+      "ranking": [
+        [
+          "Unstable angina",
+          0.9999999931671938
+        ],
+        [
+          "Stable angina",
+          6.832806273766005e-09
+        ],
+        [
+          "Pericarditis",
+          6.839651137435794e-26
+        ],
+        [
+          "GERD",
+          2.168667264845736e-30
+        ]
+      ]
+    },
+    {
+      "row": 10,
+      "age": 50,
+      "sex": "M",
+      "gold": "GERD",
+      "tag": "典型",
+      "evidence": [
+        "E_173",
+        "E_201",
+        "E_215",
+        "E_217"
+      ],
+      "ranking": [
+        [
+          "GERD",
+          0.9999999999997882
+        ],
+        [
+          "Pericarditis",
+          2.1188380525260689e-13
+        ],
+        [
+          "Stable angina",
+          3.152841190001832e-17
+        ],
+        [
+          "Unstable angina",
+          1.614349667563628e-17
+        ]
+      ]
+    },
+    {
+      "row": 87,
+      "age": 10,
+      "sex": "F",
+      "gold": "GERD",
+      "tag": "稀证据",
+      "evidence": [
+        "E_173",
+        "E_215"
+      ],
+      "ranking": [
+        [
+          "GERD",
+          0.9999999896574265
+        ],
+        [
+          "Stable angina",
+          4.062349960727708e-09
+        ],
+        [
+          "Unstable angina",
+          3.2499946972233666e-09
+        ],
+        [
+          "Pericarditis",
+          3.0302289440769445e-09
+        ]
+      ]
+    },
+    {
+      "row": 529,
+      "age": 35,
+      "sex": "M",
+      "gold": "Pericarditis",
+      "tag": "稀证据",
+      "evidence": [
+        "E_155",
+        "E_66"
+      ],
+      "ranking": [
+        [
+          "Pericarditis",
+          0.9998453595959073
+        ],
+        [
+          "Unstable angina",
+          7.86262697286714e-05
+        ],
+        [
+          "Stable angina",
+          7.600934637919781e-05
+        ],
+        [
+          "GERD",
+          4.78798480760621e-09
+        ]
+      ]
+    },
+    {
+      "row": 1003,
+      "age": 18,
+      "sex": "M",
+      "gold": "Stable angina",
+      "tag": "稀证据",
+      "evidence": [
+        "E_105",
+        "E_66"
+      ],
+      "ranking": [
+        [
+          "Unstable angina",
+          0.563005509054205
+        ],
+        [
+          "Stable angina",
+          0.4369621671770933
+        ],
+        [
+          "Pericarditis",
+          3.232179401609534e-05
+        ],
+        [
+          "GERD",
+          1.974685714737945e-09
+        ]
+      ]
+    },
+    {
+      "row": 211,
+      "age": 53,
+      "sex": "F",
+      "gold": "Stable angina",
+      "tag": "混淆",
+      "evidence": [
+        "E_105",
+        "E_218",
+        "E_225",
+        "E_69"
+      ],
+      "ranking": [
+        [
+          "Unstable angina",
+          0.515668914902173
+        ],
+        [
+          "Stable angina",
+          0.484331085097827
+        ],
+        [
+          "Pericarditis",
+          5.9894874307874915e-18
+        ],
+        [
+          "GERD",
+          4.040994064717949e-18
+        ]
+      ]
+    },
+    {
+      "row": 394,
+      "age": 26,
+      "sex": "F",
+      "gold": "Unstable angina",
+      "tag": "混淆",
+      "evidence": [
+        "E_105",
+        "E_218",
+        "E_225",
+        "E_66",
+        "E_69"
+      ],
+      "ranking": [
+        [
+          "Unstable angina",
+          0.5241118346319856
+        ],
+        [
+          "Stable angina",
+          0.47588816536801426
+        ],
+        [
+          "Pericarditis",
+          6.067677257462315e-18
+        ],
+        [
+          "GERD",
+          2.5010298025941574e-22
+        ]
+      ]
+    },
+    {
+      "row": 222,
+      "age": 26,
+      "sex": "F",
+      "gold": "Stable angina",
+      "tag": "混淆",
+      "evidence": [
+        "E_105",
+        "E_218",
+        "E_69"
+      ],
+      "ranking": [
+        [
+          "Unstable angina",
+          0.5162597184407638
+        ],
+        [
+          "Stable angina",
+          0.4837402815590509
+        ],
+        [
+          "Pericarditis",
+          1.0470111854783574e-13
+        ],
+        [
+          "GERD",
+          8.054129100042629e-14
+        ]
+      ]
+    }
+  ],
+  "positive_matrix": {
+    "GERD": {
+      "GERD": 3543
+    },
+    "Pericarditis": {
+      "Pericarditis": 3076,
+      "GERD": 19
+    },
+    "Stable angina": {
+      "Unstable angina": 2385,
+      "Pericarditis": 1
+    },
+    "Unstable angina": {
+      "Unstable angina": 2880
+    }
+  },
+  "encoded_matrix": {
+    "GERD": {
+      "GERD": 3543
+    },
+    "Pericarditis": {
+      "Pericarditis": 3076,
+      "GERD": 19
+    },
+    "Stable angina": {
+      "Stable angina": 2385,
+      "Pericarditis": 1
+    },
+    "Unstable angina": {
+      "Unstable angina": 2758,
+      "Stable angina": 122
+    }
+  }
+}
