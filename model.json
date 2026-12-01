@@ -1,0 +1,602 @@
+{
+  "nodes": [
+    {
+      "id": "D",
+      "domain": [
+        "GERD",
+        "Pericarditis",
+        "Stable angina",
+        "Unstable angina"
+      ],
+      "parents": [],
+      "cpt": {
+        "GERD": 0.2985988988885441,
+        "Pericarditis": 0.2618875211199614,
+        "Stable angina": 0.19533809178993827,
+        "Unstable angina": 0.24417548820155627
+      }
+    },
+    {
+      "id": "E_218",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have symptoms that are increased with physical exertion but alleviated with rest?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 14261,
+        "Unstable angina": 15239
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.160910748955698,
+          0.839089251044302
+        ],
+        "Unstable angina": [
+          0.2826885060717311,
+          0.7173114939282689
+        ]
+      }
+    },
+    {
+      "id": "E_173",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",
+      "risk": false,
+      "counts": {
+        "GERD": 19447,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.2514529848735615,
+          0.7485470151264385
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_215",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have symptoms that get worse after eating?",
+      "risk": false,
+      "counts": {
+        "GERD": 19346,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.25534044109156695,
+          0.744659558908433
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_201",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have a cough?",
+      "risk": false,
+      "counts": {
+        "GERD": 17968,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.3083792001847504,
+          0.6916207998152496
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_220",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have pain that is increased when you breathe in deeply?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 15826,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.3054373107473559,
+          0.6945626892526441
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_217",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Are your symptoms worse when lying down and alleviated while sitting up?",
+      "risk": false,
+      "counts": {
+        "GERD": 16753,
+        "Pericarditis": 16192,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.35514414379739045,
+          0.6448558562026095
+        ],
+        "Pericarditis": [
+          0.28937552113046916,
+          0.7106244788695308
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_13",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 14792
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.30372776051962724,
+          0.6962722394803728
+        ]
+      }
+    },
+    {
+      "id": "E_14",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have chest pain even at rest?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 13999
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.3410524333992281,
+          0.6589475666007719
+        ]
+      }
+    },
+    {
+      "id": "E_89",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you constantly feel fatigued or do you have non-restful sleep?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 9163,
+        "Unstable angina": 11509
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.4608460316526446,
+          0.5391539683473554
+        ],
+        "Unstable angina": [
+          0.45825096488750827,
+          0.5417490351124917
+        ]
+      }
+    },
+    {
+      "id": "E_155",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 12757,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.44011936630534954,
+          0.5598806336946505
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_148",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Are you feeling nauseous or do you feel like vomiting?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 0,
+        "Unstable angina": 11739
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.44742539772192413,
+          0.5525746022780759
+        ]
+      }
+    },
+    {
+      "id": "E_66",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Are you experiencing shortness of breath or difficulty breathing in a significant way?",
+      "risk": false,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 14355,
+        "Stable angina": 10385,
+        "Unstable angina": 13428
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.369991661912494,
+          0.630008338087506
+        ],
+        "Stable angina": [
+          0.388950991351415,
+          0.611049008648585
+        ],
+        "Unstable angina": [
+          0.3679280805798738,
+          0.6320719194201262
+        ]
+      }
+    },
+    {
+      "id": "E_105",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Have you ever had a heart attack or do you have angina (chest pain)?",
+      "risk": true,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 13938,
+        "Unstable angina": 17361
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.17991410248867445,
+          0.8200858975113255
+        ],
+        "Unstable angina": [
+          0.18281088204838558,
+          0.8171891179516144
+        ]
+      }
+    },
+    {
+      "id": "E_3",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Have you ever had a pericarditis?",
+      "risk": true,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 19081,
+        "Stable angina": 0,
+        "Unstable angina": 0
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.16259270636766576,
+          0.8374072936323342
+        ],
+        "Stable angina": [
+          0.9999411660881332,
+          5.883391186680002e-05
+        ],
+        "Unstable angina": [
+          0.9999529323166714,
+          4.706768332862657e-05
+        ]
+      }
+    },
+    {
+      "id": "E_225",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have close family members who had a cardiovascular disease problem before the age of 50?",
+      "risk": true,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 13054,
+        "Unstable angina": 16279
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.23192328057892564,
+          0.7680767194210744
+        ],
+        "Unstable angina": [
+          0.23373811540995948,
+          0.7662618845900405
+        ]
+      }
+    },
+    {
+      "id": "E_69",
+      "domain": [
+        0,
+        1
+      ],
+      "parents": [
+        "D"
+      ],
+      "name": "Do you have diabetes?",
+      "risk": true,
+      "counts": {
+        "GERD": 0,
+        "Pericarditis": 0,
+        "Stable angina": 12930,
+        "Unstable angina": 16199
+      },
+      "cpt": {
+        "GERD": [
+          0.9999615103344752,
+          3.848966552480659e-05
+        ],
+        "Pericarditis": [
+          0.9999561153289156,
+          4.388467108439022e-05
+        ],
+        "Stable angina": [
+          0.23921868565040894,
+          0.7607813143495911
+        ],
+        "Unstable angina": [
+          0.2375035300762497,
+          0.7624964699237503
+        ]
+      }
+    }
+  ],
+  "train_counts": {
+    "Unstable angina": 21244,
+    "GERD": 25979,
+    "Stable angina": 16995,
+    "Pericarditis": 22785
+  }
+}
